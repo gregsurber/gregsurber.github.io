@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-11-30 14:28 UTC",
-  "total_items": 10,
+  "generated_at": "2026-11-30 14:53 UTC",
+  "total_items": 11,
   "categories": [
     "24h News & Breaches",
     "Vulnerability Mgmt",
     "Incident Response",
     "Cloud & AI Security",
-    "New Tooling"
+    "New Tooling",
+    "Learning"
   ],
   "items": [
     {
@@ -46,6 +47,16 @@
       "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
       "published": "2026-11-30T12:04:14+00:00",
       "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Learning",
+      "source": "Bruce Schneier",
+      "title": "Reclaiming AI for the Public Good",
+      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "published": "2026-11-30T12:03:29+00:00",
+      "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it ne...",
       "cves": [],
       "related_links": []
     },
