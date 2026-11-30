@@ -41,6 +41,11 @@ FEEDS = {
         ("SpecterOps", "https://posts.specterops.io/feed"),
         ("TrustedSec", "https://trustedsec.com/feed.rss"),
     ],
+        "Learning": [
+        ("Daniel Miessler", "https://newsletter.danielmiessler.com/archive"),
+        ("Bruce Schneier", "https://www.schneier.com/feed/atom/"),
+        ("Brian Krebs", "https://krebsonsecurity.com/feed/"),
+    ],
 }
 
 CVE_REGEX = re.compile(r"\bCVE-\d{4}-\d{4,7}\b", re.IGNORECASE)
