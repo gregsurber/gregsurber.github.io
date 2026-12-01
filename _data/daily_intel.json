@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 14:53 UTC",
-  "total_items": 11,
+  "generated_at": "2026-12-01 11:23 UTC",
+  "total_items": 55,
   "categories": [
     "24h News & Breaches",
     "Vulnerability Mgmt",
@@ -11,22 +11,494 @@
   ],
   "items": [
     {
+      "category": "Incident Response",
+      "source": "Cisco Talos",
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "published": "2026-12-01T11:00:00+00:00",
+      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
+      "cves": [],
+      "related_links": []
+    },
+    {
       "category": "24h News & Breaches",
-      "source": "The Record",
-      "title": "Japan’s JERA power company says it was hacked",
-      "url": "https://therecord.media/japan-jera-cyberattack-energy",
-      "published": "2026-11-30T13:30:00+00:00",
-      "summary": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
+      "source": "The Hacker News",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "published": "2026-12-01T10:23:27+00:00",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "published": "2026-12-01T09:37:01+00:00",
+      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, ...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "24h News & Breaches",
       "source": "The Record",
-      "title": "Czechia suspends government portals, digital ID service after cyberattack",
-      "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
-      "published": "2026-11-30T13:15:00+00:00",
-      "summary": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
+      "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+      "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+      "published": "2026-12-01T09:00:00+00:00",
+      "summary": "A coalition of digital freedom organizations said two spouses of Azerbaijani political prisoners and other figures were spearphished with the goal of spreading Windows- based malware.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "SANS ISC",
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33562",
+      "published": "2026-12-01T08:46:04+00:00",
+      "summary": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers &#xe2;&#x20ac;&#x201c; whether in the form of identification of vulnerabilities in the Linux kernel&#x5b; 1 &#x5d;, discover...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "published": "2026-12-01T07:38:25+00:00",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "published": "2026-12-01T06:26:48+00:00",
+      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "published": "2026-12-01T06:20:22+00:00",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which...",
+      "cves": [
+        "CVE-2026-125812"
+      ],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "published": "2026-12-01T05:27:31+00:00",
+      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep yo...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "published": "2026-12-01T05:10:24+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed belo...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "published": "2026-12-01T02:29:47+00:00",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data s...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "SANS ISC",
+      "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33560",
+      "published": "2026-12-01T02:00:02+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+      "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+      "published": "2026-12-01T00:00:00+00:00",
+      "summary": "British Prime Minister Andy Burnham told a parliamentary committee Monday that a cyberattack which hit the Department for Work and Pensions last week was enabled by artificial intelligence.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "published": "2026-11-30T23:02:20+00:00",
+      "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &quot;intent-based&quot; approach faces a tough test.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "published": "2026-11-30T22:09:52+00:00",
+      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Incident Response",
+      "source": "Palo Alto Unit 42",
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "published": "2026-11-30T22:00:04+00:00",
+      "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+      "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+      "published": "2026-11-30T21:30:00+00:00",
+      "summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+      "url": "https://therecord.media/ghana-cyberattack-financial-system",
+      "published": "2026-11-30T21:15:00+00:00",
+      "summary": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "published": "2026-11-30T20:48:18+00:00",
+      "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "published": "2026-11-30T19:36:32+00:00",
+      "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+      "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "published": "2026-11-30T19:15:23+00:00",
+      "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "http://arxiv.org/abs/2611.41910v1",
+      "published": "2026-11-30T18:59:51+00:00",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while dete...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "http://arxiv.org/abs/2611.41901v1",
+      "published": "2026-11-30T18:59:23+00:00",
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight conn...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "The Emergence of Action Spaces in Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2611.41888v1",
+      "published": "2026-11-30T18:54:08+00:00",
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+      "url": "http://arxiv.org/abs/2611.41870v1",
+      "published": "2026-11-30T18:48:34+00:00",
+      "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four fami...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "MExAS: Measuring Exhaustive Agentic Search",
+      "url": "http://arxiv.org/abs/2611.41869v1",
+      "published": "2026-11-30T18:48:23+00:00",
+      "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scale c...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+      "url": "http://arxiv.org/abs/2611.41856v1",
+      "published": "2026-11-30T18:42:30+00:00",
+      "summary": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes, the rate at which code of a given age is found to need fixing, and how that rat...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
+      "url": "http://arxiv.org/abs/2611.41839v1",
+      "published": "2026-11-30T18:35:55+00:00",
+      "summary": "The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection attacks or goal pressure. To mitigate these risks, agents typically request appr...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+      "url": "http://arxiv.org/abs/2611.41836v1",
+      "published": "2026-11-30T18:34:57+00:00",
+      "summary": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+      "url": "http://arxiv.org/abs/2611.41820v1",
+      "published": "2026-11-30T18:27:01+00:00",
+      "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+      "url": "http://arxiv.org/abs/2611.41809v1",
+      "published": "2026-11-30T18:24:26+00:00",
+      "summary": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen,...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+      "url": "http://arxiv.org/abs/2611.41807v1",
+      "published": "2026-11-30T18:24:02+00:00",
+      "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+      "url": "http://arxiv.org/abs/2611.41804v1",
+      "published": "2026-11-30T18:22:51+00:00",
+      "summary": "Agent evaluations usually score tasks as passed or failed, while economic errors are priced asymmetrically in currency. malha generates a synthetic Brazilian company's complete fiscal year---NF-e XMLs, double-entry journal, trial balances, rendered scanned source documents, and statutory ECD and EFD...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs",
+      "url": "http://arxiv.org/abs/2611.41784v1",
+      "published": "2026-11-30T18:16:16+00:00",
+      "summary": "An audit of an AI agent starts from its log, and tamper evidence shows that a log was not altered, not that it is complete. Where no trusted counter numbers every action, the actions missing from every log can still be counted, by capture-recapture over several incomplete logs. Five pre-registered s...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "published": "2026-11-30T17:53:41+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Learning",
+      "source": "Bruce Schneier",
+      "title": "Will AI Break Cryptography This Week?",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "published": "2026-11-30T17:45:16+00:00",
+      "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "The second half of harness design: from agents to Bots",
+      "url": "http://arxiv.org/abs/2611.41723v1",
+      "published": "2026-11-30T17:42:48+00:00",
+      "summary": "The second half of harness design is moving AI from agents organized around tasks to Bots that keep taking part in work across tasks. Bots are able to actively accumulate and correct past experience, adjust goals within their authorization, and build long-term collaborative relationships with people...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
+      "url": "http://arxiv.org/abs/2611.41714v1",
+      "published": "2026-11-30T17:40:50+00:00",
+      "summary": "Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent only proposes actions and an external control plane decides, verifying identity, e...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+      "url": "http://arxiv.org/abs/2611.41695v1",
+      "published": "2026-11-30T17:31:44+00:00",
+      "summary": "Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and related to one another while the observer moves, often after the relevant objects have left view. Past observations may remain accurate records yet no longer describe the scene at th...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+      "url": "http://arxiv.org/abs/2611.41691v1",
+      "published": "2026-11-30T17:29:27+00:00",
+      "summary": "Large language model (LLM) agents that call external tools are increasingly proposed for manufacturing decision support, yet little is known about how reliably they orchestrate an existing monitoring pipeline, how they fail, and what they cost. We present a process-agnostic evaluation harness that w...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "url": "http://arxiv.org/abs/2611.41659v1",
+      "published": "2026-11-30T17:14:17+00:00",
+      "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet th...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "HoloMotion-2 Technical Report",
+      "url": "http://arxiv.org/abs/2611.41643v1",
+      "published": "2026-11-30T17:05:10+00:00",
+      "summary": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spannin...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory",
+      "url": "http://arxiv.org/abs/2611.41619v1",
+      "published": "2026-11-30T16:52:04+00:00",
+      "summary": "A coding agent is a language model inside a scaffold, the program that gives the model its tools, prompts and retries. Leaderboards report one resolve rate per agent and cannot say how much belongs to the model and how much to the scaffold. We frame the question as a cross-classified explanatory ite...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+      "url": "https://therecord.media/cyberattack-college-board-ai",
+      "published": "2026-11-30T16:45:00+00:00",
+      "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "published": "2026-11-30T16:38:52+00:00",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "SANS ISC",
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33556",
+      "published": "2026-11-30T16:34:34+00:00",
+      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfus...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "published": "2026-11-30T16:02:56+00:00",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "published": "2026-11-30T15:48:50+00:00",
+      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "published": "2026-11-30T15:16:38+00:00",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's securit...",
       "cves": [],
       "related_links": []
     },
@@ -61,64 +533,42 @@
       "related_links": []
     },
     {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "published": "2026-11-30T10:43:14+00:00",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the ...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "published": "2026-11-30T08:51:11+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK afte...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "published": "2026-11-30T05:46:07+00:00",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carrie...",
+      "category": "Vulnerability Mgmt",
+      "source": "CISA KEV",
+      "title": "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "published": "2026-11-30T12:00:00+00:00",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting ...",
       "cves": [
-        "CVE-2026-124286"
+        "CVE-2026-125160"
+      ],
+      "related_links": [
+        {
+          "source": "CISA Advisories",
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA KEV",
+      "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "published": "2026-11-30T12:00:00+00:00",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session...",
+      "cves": [
+        "CVE-2026-61500"
       ],
       "related_links": []
     },
     {
-      "category": "24h News & Breaches",
-      "source": "SANS ISC",
-      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-      "url": "https://isc.sans.edu/diary/rss/33558",
-      "published": "2026-11-30T02:00:03+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "SANS ISC",
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33556",
-      "published": "2026-11-29T21:02:10+00:00",
-      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfus...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "Microsoft Security Blog",
-      "title": "Defending against ARTEX with Microsoft Perception",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-      "published": "2026-11-29T18:15:41+00:00",
-      "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .",
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "published": "2026-11-30T12:00:00+00:00",
+      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (...",
       "cves": [],
       "related_links": []
     }
