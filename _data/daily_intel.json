@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 03:54 UTC",
-  "total_items": 2,
+  "generated_at": "2026-12-08 00:12 UTC",
+  "total_items": 24,
   "categories": [
     "24h News & Breaches",
     "Vulnerability Mgmt",
@@ -11,22 +11,259 @@
   ],
   "items": [
     {
+      "category": "Incident Response",
+      "source": "Palo Alto Unit 42",
+      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "published": "2026-12-07T23:00:42+00:00",
+      "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
+      "cves": [],
+      "related_links": []
+    },
+    {
       "category": "24h News & Breaches",
-      "source": "SANS ISC",
-      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33580",
-      "published": "2026-12-07T02:15:11+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "source": "Dark Reading",
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "published": "2026-12-07T22:53:21+00:00",
+      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
       "cves": [],
       "related_links": []
     },
     {
       "category": "24h News & Breaches",
       "source": "SANS ISC",
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "url": "https://isc.sans.edu/diary/rss/33578",
-      "published": "2026-12-06T21:21:01+00:00",
-      "summary": "A new major Wireshark version was released: version 5 . &#xd;",
+      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33584",
+      "published": "2026-12-07T21:49:52+00:00",
+      "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "published": "2026-12-07T21:35:47+00:00",
+      "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "published": "2026-12-07T20:44:00+00:00",
+      "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "SANS ISC",
+      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33582",
+      "published": "2026-12-07T20:05:35+00:00",
+      "summary": "If you&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers the...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "AWS Security Blog",
+      "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+      "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+      "published": "2026-12-07T20:04:04+00:00",
+      "summary": "Many applications encrypt data keys and other secrets with an RSA key in AWS Key Management Service (AWS KMS). This post shows you how to help protect those secrets with a quantum-resistant alternative. AWS KMS is a managed service for creating and controlling the cryptographic k...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+      "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+      "published": "2026-12-07T18:20:28+00:00",
+      "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "published": "2026-12-07T17:50:04+00:00",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human gu...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "AWS Security Blog",
+      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+      "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+      "published": "2026-12-07T17:08:17+00:00",
+      "summary": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, these services cover t...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "published": "2026-12-07T16:22:00+00:00",
+      "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "published": "2026-12-07T16:12:42+00:00",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What'...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "published": "2026-12-07T15:55:18+00:00",
+      "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Greece takes tax portal offline amid investigation into cyberattack",
+      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+      "published": "2026-12-07T14:32:00+00:00",
+      "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "url": "https://therecord.media/reddit-online-safety-uk-fine",
+      "published": "2026-12-07T14:30:00+00:00",
+      "summary": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "published": "2026-12-07T13:44:30+00:00",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+      "url": "https://therecord.media/lg-energy-cyberattack-factories",
+      "published": "2026-12-07T13:00:00+00:00",
+      "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "published": "2026-12-07T12:56:26+00:00",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maxi...",
+      "cves": [
+        "CVE-2026-125690"
+      ],
+      "related_links": []
+    },
+    {
+      "category": "Learning",
+      "source": "Bruce Schneier",
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "published": "2026-12-07T12:03:20+00:00",
+      "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer da...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA KEV",
+      "title": "CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "published": "2026-12-07T12:00:00+00:00",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the ...",
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "related_links": [
+        {
+          "source": "CISA Advisories",
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+        },
+        {
+          "source": "The Hacker News",
+          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        }
+      ]
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "published": "2026-12-07T11:39:40+00:00",
+      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Pola...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "published": "2026-12-07T08:28:10+00:00",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, C...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "published": "2026-12-07T05:42:14+00:00",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a cas...",
+      "cves": [
+        "CVE-2026-129817"
+      ],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "SANS ISC",
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33580",
+      "published": "2026-12-07T02:15:11+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "cves": [],
       "related_links": []
     }
