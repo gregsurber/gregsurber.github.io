@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17 17:00 UTC",
-  "total_items": 75,
+  "generated_at": "2026-12-18 01:52 UTC",
+  "total_items": 69,
   "categories": [
     "24h News & Breaches",
     "Vulnerability Mgmt",
@@ -10,6 +10,116 @@
     "Learning"
   ],
   "items": [
+    {
+      "category": "24h News & Breaches",
+      "source": "SANS ISC",
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "published": "2026-12-18T01:04:20+00:00",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "published": "2026-12-17T22:35:32+00:00",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "published": "2026-12-17T21:30:07+00:00",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "Microsoft Security Blog",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "published": "2026-12-17T21:07:16+00:00",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "AWS Security Blog",
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-17T20:05:31+00:00",
+      "summary": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and query results run in one AWS Region. Consider a national rooftop-solar subsidy program in India. Program analysts want t...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "published": "2026-12-17T19:48:21+00:00",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+      "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+      "published": "2026-12-17T19:33:00+00:00",
+      "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "AWS Security Blog",
+      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+      "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+      "published": "2026-12-17T19:29:22+00:00",
+      "summary": "Today, we’re announcing AWS IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management (IAM). CODA lets service providers manage time-bound access to AWS accounts outside their organization, without provisioning and tracking IAM ro...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Incident Response",
+      "source": "Cisco Talos",
+      "title": "Pour one out for our incident response friends",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "published": "2026-12-17T19:00:00+00:00",
+      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "published": "2026-12-17T18:55:47+00:00",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
+      "published": "2026-12-17T17:45:00+00:00",
+      "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+      "cves": [],
+      "related_links": []
+    },
     {
       "category": "Cloud & AI Security",
       "source": "AWS Security Blog",
@@ -82,31 +192,11 @@
     },
     {
       "category": "24h News & Breaches",
-      "source": "The Record",
-      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-      "published": "2026-12-17T14:15:00+00:00",
-      "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
       "source": "The Hacker News",
       "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
       "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
       "published": "2026-12-17T13:51:19+00:00",
       "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spy...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Record",
-      "title": "Germany commandeers Android malware to alert victims to device infections",
-      "url": "https://therecord.media/germany-android-malware-infection",
-      "published": "2026-12-17T13:00:00+00:00",
-      "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
       "cves": [],
       "related_links": []
     },
@@ -142,6 +232,81 @@
     },
     {
       "category": "Vulnerability Mgmt",
+      "source": "CISA KEV",
+      "title": "CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the app...",
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA KEV",
+      "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that shou...",
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA KEV",
+      "title": "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when ...",
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "related_links": [
+        {
+          "source": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS500...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE...",
+      "cves": [
+        "CVE-2026-134590",
+        "CVE-2026-134906"
+      ],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
       "source": "CISA Advisories",
       "title": "Crebri Technologies ERP",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
@@ -150,6 +315,36 @@
       "cves": [
         "CVE-2026-147536"
       ],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (C...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems...",
+      "cves": [],
       "related_links": []
     },
     {
@@ -168,13 +363,35 @@
     {
       "category": "Vulnerability Mgmt",
       "source": "CISA Advisories",
+      "title": "Netis Systems MW5360",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Route...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
       "title": "Oxford Instruments Imaris Viewer",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "published": "2026-12-17T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS ...",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311) CV...",
       "cves": [
-        "CVE-2026-1234",
-        "CVE-2026-12345"
+        "CVE-2026-155310",
+        "CVE-2026-155311"
+      ],
+      "related_links": []
+    },
+    {
+      "category": "Vulnerability Mgmt",
+      "source": "CISA Advisories",
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equip...",
+      "cves": [
+        "CVE-2026-123793"
       ],
       "related_links": []
     },
@@ -268,13 +485,7 @@
       "cves": [
         "CVE-2026-142383"
       ],
-      "related_links": [
-        {
-          "source": "CISA KEV",
-          "title": "CVE-2026-142383: Fortinet FortiWeb Path Traversal Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
-        }
-      ]
+      "related_links": []
     },
     {
       "category": "New Tooling",
@@ -317,48 +528,6 @@
       "related_links": []
     },
     {
-      "category": "Incident Response",
-      "source": "Palo Alto Unit 42",
-      "title": "The Future of OAuth Threats",
-      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-      "published": "2026-12-16T23:00:45+00:00",
-      "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "Dark Reading",
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "published": "2026-12-16T22:23:17+00:00",
-      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "Dark Reading",
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "published": "2026-12-16T20:38:20+00:00",
-      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "published": "2026-12-16T19:26:51+00:00",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930...",
-      "cves": [
-        "CVE-2026-145930"
-      ],
-      "related_links": []
-    },
-    {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
       "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
@@ -387,24 +556,6 @@
       "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gi...",
       "cves": [],
       "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "published": "2026-12-16T18:49:03+00:00",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the ...",
-      "cves": [
-        "CVE-2026-131524"
-      ],
-      "related_links": [
-        {
-          "source": "CISA KEV",
-          "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
-        }
-      ]
     },
     {
       "category": "Cloud & AI Security",
@@ -507,16 +658,6 @@
       "related_links": []
     },
     {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "published": "2026-12-16T17:00:55+00:00",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to t...",
-      "cves": [],
-      "related_links": []
-    },
-    {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
       "title": "Agent-Driven Optimization for Semantic Query Plans",
@@ -584,246 +725,6 @@
       "published": "2026-12-16T15:58:03+00:00",
       "summary": "Public model hubs such as Hugging Face are a common source of open-weight checkpoints, both from the original developers and from third parties offering fine-tuned or quantized variants. We show that an attacker who publishes a checkpoint can turn the model into malware without any training. We comp...",
       "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-      "cves": [
-        "CVE-2022-32793"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "cves": [
-        "CVE-2022-26771"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers ...",
-      "cves": [
-        "CVE-2024-3157"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful ...",
-      "cves": [
-        "CVE-2026-120017"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-      "cves": [
-        "CVE-2025-29927"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-86934: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "cves": [
-        "CVE-2026-86934"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-58072: Veeam Service Provider Console Path Traversal Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "cves": [
-        "CVE-2026-58072"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-58073: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-      "cves": [
-        "CVE-2026-58073"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-41225: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-      "cves": [
-        "CVE-2026-41225"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2025-54249: Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "cves": [
-        "CVE-2025-54249"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2025-4576: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "cves": [
-        "CVE-2025-4576"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2025-4123: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana...",
-      "cves": [
-        "CVE-2025-4123"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2025-4388: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "cves": [
-        "CVE-2025-4388"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2025-46337: ADOdb SQL Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-      "cves": [
-        "CVE-2025-46337"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2024-38474: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended...",
-      "cves": [
-        "CVE-2024-38474"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2024-25608: Liferay Portal and DXP Open Redirect Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
-      "cves": [
-        "CVE-2024-25608"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2024-37152: Argo Project Argo CD Improper Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "cves": [
-        "CVE-2024-37152"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2023-45648: Apache Tomcat Improper Input Validation Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially ena...",
-      "cves": [
-        "CVE-2023-45648"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2022-0342: Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication ...",
-      "cves": [
-        "CVE-2022-0342"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-145705: Microsoft Windows Out-of-bounds Read Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "cves": [
-        "CVE-2026-145705"
-      ],
       "related_links": []
     }
   ]
