@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 15:55 UTC",
-  "total_items": 0,
+  "generated_at": "2026-12-21 01:42 UTC",
+  "total_items": 2,
   "categories": [
     "24h News & Breaches",
     "Vulnerability Mgmt",
@@ -9,5 +9,26 @@
     "New Tooling",
     "Learning"
   ],
-  "items": []
+  "items": [
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Senate approves FISA renewal, sending it to Trump",
+      "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "published": "2026-12-20T16:43:00+00:00",
+      "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "published": "2026-12-20T16:22:00+00:00",
+      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+      "cves": [],
+      "related_links": []
+    }
+  ]
 }
