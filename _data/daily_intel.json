@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22 03:37 UTC",
-  "total_items": 34,
+  "generated_at": "2026-12-22 17:47 UTC",
+  "total_items": 48,
   "categories": [
     "24h News & Breaches",
     "Vulnerability Mgmt",
@@ -10,6 +10,136 @@
     "Learning"
   ],
   "items": [
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "url": "https://therecord.media/uk-labor-party-data-breach",
+      "published": "2026-12-22T17:39:00+00:00",
+      "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "Cloudflare Security",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "published": "2026-12-22T17:10:18+00:00",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "published": "2026-12-22T16:20:00+00:00",
+      "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "published": "2026-12-22T15:30:00+00:00",
+      "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "published": "2026-12-22T14:53:38+00:00",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+      "published": "2026-12-22T14:15:00+00:00",
+      "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Record",
+      "title": "AI agents used in hacking campaign targeting US, European defense industries",
+      "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+      "published": "2026-12-22T12:19:00+00:00",
+      "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "published": "2026-12-22T12:01:04+00:00",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major imp...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "published": "2026-12-22T08:51:20+00:00",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "published": "2026-12-22T07:33:08+00:00",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 2...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "SANS ISC",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "published": "2026-12-22T06:48:16+00:00",
+      "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "New Tooling",
+      "source": "TrustedSec",
+      "title": "An Unauthenticated ZTP Server, a Hash Hashcat Couldn't Crack, and an LLM",
+      "url": "https://trustedsec.com/blog/an-unauthenticated-ztp-server-a-hash-hashcat-couldnt-crack-and-an-llm",
+      "published": "2026-12-22T05:00:00+00:00",
+      "summary": "&lt;p&gt;One unfamiliar hash. After about an hour, a new Hashcat mode. In this blog, we detail how an LLM helped him turn a Cisco $14$ hash into a GPU-accelerated Hashcat module, now part of the official project.&lt;/p&gt;",
+      "cves": [],
+      "related_links": []
+    },
     {
       "category": "24h News & Breaches",
       "source": "The Hacker News",
@@ -53,6 +183,26 @@
       "related_links": []
     },
     {
+      "category": "Cloud & AI Security",
+      "source": "Microsoft Security Blog",
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "published": "2026-12-22T02:00:00+00:00",
+      "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "Dark Reading",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "published": "2026-12-21T23:18:38+00:00",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "cves": [],
+      "related_links": []
+    },
+    {
       "category": "Learning",
       "source": "Brian Krebs",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -84,16 +234,6 @@
     },
     {
       "category": "24h News & Breaches",
-      "source": "The Record",
-      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-      "published": "2026-12-21T21:20:00+00:00",
-      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
       "source": "Dark Reading",
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
       "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
@@ -114,6 +254,36 @@
     },
     {
       "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "url": "http://arxiv.org/abs/2612.35488v1",
+      "published": "2026-12-21T18:53:11+00:00",
+      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch withou...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "url": "http://arxiv.org/abs/2612.35479v1",
+      "published": "2026-12-21T18:50:39+00:00",
+      "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a frame...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "url": "http://arxiv.org/abs/2612.35449v1",
+      "published": "2026-12-21T18:44:21+00:00",
+      "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous ma...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
       "source": "AWS Security Blog",
       "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
       "url": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
@@ -129,6 +299,16 @@
       "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
       "published": "2026-12-21T18:33:29+00:00",
       "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "url": "http://arxiv.org/abs/2612.35410v1",
+      "published": "2026-12-21T18:23:37+00:00",
+      "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchma...",
       "cves": [],
       "related_links": []
     },
@@ -154,201 +334,161 @@
     },
     {
       "category": "Cloud & AI Security",
-      "source": "AWS Security Blog",
-      "title": "Introducing the new rule management experience in the AWS WAF console",
-      "url": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
-      "published": "2026-12-21T17:03:46+00:00",
-      "summary": "Protection packs are only as effective as the rules inside them and the order those rules run in. In this post, protection pack and web ACL mean the same thing. As your protections grow to include managed rule groups, rate-based rules, IP set and geographic match rules, and custo...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "Microsoft Security Blog",
-      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-      "published": "2026-12-21T16:48:41+00:00",
-      "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Record",
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "url": "https://therecord.media/quest-cyberattack-data-sec",
-      "published": "2026-12-21T16:15:00+00:00",
-      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "Dark Reading",
-      "title": "How SelectQuote Turned Compliance Into Better Access Control",
-      "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "published": "2026-12-21T15:27:39+00:00",
-      "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "published": "2026-12-21T15:10:41+00:00",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An offici...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Record",
-      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "published": "2026-12-21T15:00:00+00:00",
-      "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "Dark Reading",
-      "title": "America's Cybersecurity Wake-Up Call",
-      "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "published": "2026-12-21T14:00:24+00:00",
-      "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "Cloudflare Security",
-      "title": "Introducing global rate limiting",
-      "url": "https://blog.cloudflare.com/global-rate-limiting/",
-      "published": "2026-12-21T14:00:00+00:00",
-      "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Record",
-      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "published": "2026-12-21T13:15:00+00:00",
-      "summary": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "published": "2026-12-21T12:29:54+00:00",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up b...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "published": "2026-12-21T12:21:36+00:00",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use,...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "SANS ISC",
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33644",
-      "published": "2026-12-21T12:07:47+00:00",
-      "summary": "&#x5b;This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program&#x5d; &#xd;",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Learning",
-      "source": "Bruce Schneier",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "published": "2026-12-21T12:02:10+00:00",
-      "summary": "Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220; interests &#8220;: We are introducing Interests, an optional new connector that enables Muse to share your interests wi...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "Dark Reading",
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-      "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-      "published": "2026-12-21T11:30:35+00:00",
-      "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "published": "2026-12-21T11:30:25+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, acco...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "published": "2026-12-21T11:30:00+00:00",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "Dark Reading",
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "published": "2026-12-21T11:14:11+00:00",
-      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "Dark Reading",
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "published": "2026-12-21T11:05:15+00:00",
-      "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-      "published": "2026-12-21T07:27:23+00:00",
-      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and crypto...",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+      "url": "http://arxiv.org/abs/2612.35346v1",
+      "published": "2026-12-21T17:55:06+00:00",
+      "summary": "Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and tra...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "A Graded Delegation Architecture for Agentic Commerce",
-      "url": "http://arxiv.org/abs/2612.31368v1",
-      "published": "2026-12-20T11:42:11+00:00",
-      "summary": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an archit...",
+      "title": "From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins",
+      "url": "http://arxiv.org/abs/2612.35342v1",
+      "published": "2026-12-21T17:54:07+00:00",
+      "summary": "Digital twins (DTs) are increasingly extended with Artificial Intelligence/Machine Learning (AI/ML). A core objective being pursued using these smart DTs is to enable prediction, adaptation, and decision making in societal, industrial, and environmental applications. However, intelligence is still c...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "url": "http://arxiv.org/abs/2612.35337v1",
+      "published": "2026-12-21T17:50:24+00:00",
+      "summary": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed condition...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+      "url": "http://arxiv.org/abs/2612.35297v1",
+      "published": "2026-12-21T17:32:37+00:00",
+      "summary": "AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and mon...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+      "url": "http://arxiv.org/abs/2612.35284v1",
+      "published": "2026-12-21T17:25:56+00:00",
+      "summary": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering",
+      "url": "http://arxiv.org/abs/2612.35256v1",
+      "published": "2026-12-21T17:16:30+00:00",
+      "summary": "Simulation question answering (QA) tests how accurately a method predicts future states, object interactions, and counterfactual outcomes. Specialized tools compute exact target dynamics. Yet allowing a QA-agent to pick tools after seeing the question rewards task-specific matching rather than genui...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+      "url": "http://arxiv.org/abs/2612.35255v1",
+      "published": "2026-12-21T17:16:30+00:00",
+      "summary": "Simulation question answering (QA) tests which properties of a simulated outcome an agent can predict from partial observations. Which computations should an agent prepare if it can acquire only a few tools before it sees the question? We study question imagination to anticipate demand for tools and...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+      "url": "http://arxiv.org/abs/2612.35246v1",
+      "published": "2026-12-21T17:15:12+00:00",
+      "summary": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexit...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Keep Moving, Robot",
+      "url": "http://arxiv.org/abs/2612.35234v1",
+      "published": "2026-12-21T17:07:21+00:00",
+      "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
+      "url": "http://arxiv.org/abs/2612.35219v1",
+      "published": "2026-12-21T16:59:39+00:00",
+      "summary": "Do the SQL checks in EnterpriseOps-Gym capture what enterprise users ask agents to do, and how do errors in those checks affect reported scores? We investigate all 649 public tasks through mechanical screening, human execution and review of recorded traces. We find contradictory assertions, checks t...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "url": "http://arxiv.org/abs/2612.35217v1",
+      "published": "2026-12-21T16:59:23+00:00",
+      "summary": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing method...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "The Winner's Curse in Recursive Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.35155v1",
+      "published": "2026-12-21T16:34:38+00:00",
+      "summary": "Self-improving code agents choose among $K$ edits evaluated on $m$ tasks. Using the largest observed gain as evidence for an edit can overstate its value. Double-Checked Acceptance selects a winner on each half of a validation batch and evaluates it on the other half. For a fixed candidate pool and ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics",
+      "url": "http://arxiv.org/abs/2612.35142v1",
+      "published": "2026-12-21T16:29:59+00:00",
+      "summary": "Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+      "url": "http://arxiv.org/abs/2612.35138v1",
+      "published": "2026-12-21T16:28:02+00:00",
+      "summary": "We study how a single agent coordinates locomotion and manipulation on simulated bipedal humanoids and wheeled robots. Given onboard observations, GPT-6.3 Astra issues direct commands or writes programs that respond to sensor feedback. Across 10 simulation benchmarks, the agent passed 72 of 145 task...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "url": "http://arxiv.org/abs/2612.35130v1",
+      "published": "2026-12-21T16:25:09+00:00",
+      "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 e...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
+      "url": "http://arxiv.org/abs/2612.35121v1",
+      "published": "2026-12-21T16:21:45+00:00",
+      "summary": "LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage. Reading a branch, however, remains expensive. Each branch runs on its own compute node with a cold buffer pool, so t...",
       "cves": [],
       "related_links": []
     }
