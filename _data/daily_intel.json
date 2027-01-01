@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31 18:20 UTC",
-  "total_items": 50,
+  "generated_at": "2027-01-01 03:25 UTC",
+  "total_items": 38,
   "categories": [
     "24h News & Breaches",
     "Vulnerability Mgmt",
@@ -17,6 +17,26 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "published": "2027-02-09T16:00:00+00:00",
       "summary": "",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "24h News & Breaches",
+      "source": "The Hacker News",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "published": "2027-01-01T02:03:26+00:00",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "Microsoft Security Blog",
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "published": "2026-12-31T20:00:00+00:00",
+      "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
       "cves": [],
       "related_links": []
     },
@@ -120,7 +140,13 @@
       "cves": [
         "CVE-2026-160777"
       ],
-      "related_links": []
+      "related_links": [
+        {
+          "source": "CISA Advisories",
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+        }
+      ]
     },
     {
       "category": "24h News & Breaches",
@@ -139,6 +165,66 @@
       "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
       "published": "2026-12-31T11:00:00+00:00",
       "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+      "url": "http://arxiv.org/abs/2612.50228v1",
+      "published": "2026-12-31T10:50:24+00:00",
+      "summary": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+      "url": "http://arxiv.org/abs/2612.50163v1",
+      "published": "2026-12-31T10:01:43+00:00",
+      "summary": "LLM agents can incur substantial inference cost on complex tasks that require long interaction trajectories. Existing cost-saving methods mainly compress accumulated history or control execution stopping, but do not change the behavior that generates unnecessary interactions. We introduce EvoCost, a...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+      "url": "http://arxiv.org/abs/2612.50156v1",
+      "published": "2026-12-31T09:57:09+00:00",
+      "summary": "Autonomous research agents solve complex scientific tasks through iterative exploration to identify effective task-specific optimization strategies. However, despite structuring the research process via orchestration mechanisms such as tree expansion or parallel execution, existing systems still und...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+      "url": "http://arxiv.org/abs/2612.50127v1",
+      "published": "2026-12-31T09:33:11+00:00",
+      "summary": "AI-for-AI (AI4AI) systems increasingly automate model development and research decisions, yet remain largely confined to local optimization rather than fundamental methodological innovation. We attribute this limitation to two key challenges: unstructured idea generation, which hinders agents from s...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+      "url": "http://arxiv.org/abs/2612.50113v1",
+      "published": "2026-12-31T09:20:17+00:00",
+      "summary": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+      "url": "http://arxiv.org/abs/2612.50110v1",
+      "published": "2026-12-31T09:19:10+00:00",
+      "summary": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate ...",
       "cves": [],
       "related_links": []
     },
@@ -163,6 +249,26 @@
       "related_links": []
     },
     {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+      "url": "http://arxiv.org/abs/2612.50070v1",
+      "published": "2026-12-31T08:45:53+00:00",
+      "summary": "Existing benchmarks for GUI agents largely evaluate whether a task is eventually completed, rather than whether an agent can adaptively batch actions, deciding both which steps to execute together and when to stop for a new observation. We introduce BatchBench, a reproducible GUI benchmark spanning ...",
+      "cves": [],
+      "related_links": []
+    },
+    {
+      "category": "Cloud & AI Security",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+      "url": "http://arxiv.org/abs/2612.50057v1",
+      "published": "2026-12-31T08:37:36+00:00",
+      "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience. However, manual coordination across scene setup,...",
+      "cves": [],
+      "related_links": []
+    },
+    {
       "category": "24h News & Breaches",
       "source": "The Hacker News",
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
@@ -173,359 +279,123 @@
       "related_links": []
     },
     {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "published": "2026-12-31T02:17:50+00:00",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years ...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "published": "2026-12-31T01:18:44+00:00",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and ...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Hacker News",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "published": "2026-12-31T01:14:13+00:00",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to br...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "24h News & Breaches",
-      "source": "The Record",
-      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
-      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
-      "published": "2026-12-30T22:00:00+00:00",
-      "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Incident Response",
-      "source": "Palo Alto Unit 42",
-      "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
-      "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
-      "published": "2026-12-30T21:00:43+00:00",
-      "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
-      "cves": [],
-      "related_links": []
-    },
-    {
       "category": "Cloud & AI Security",
-      "source": "Microsoft Security Blog",
-      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
-      "published": "2026-12-30T21:00:00+00:00",
-      "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence int...",
+      "source": "arXiv (cs.CR / cs.AI)",
+      "title": "Breaking LLM Weight Fingerprints via Normalization Layers",
+      "url": "http://arxiv.org/abs/2612.50048v1",
+      "published": "2026-12-31T08:26:56+00:00",
+      "summary": "Large language model (LLM) fingerprinting helps detect unauthorized model reuse by verifying whether a suspect model is derived from a reference model. Weight-based fingerprints are particularly well suited to white-box forensic analysis, as they can be extracted directly from model parameters witho...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-      "url": "http://arxiv.org/abs/2612.49102v1",
-      "published": "2026-12-30T18:47:00+00:00",
-      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three sa...",
+      "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "url": "http://arxiv.org/abs/2612.50030v1",
+      "published": "2026-12-31T08:07:43+00:00",
+      "summary": "AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the exact terms approved...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "url": "http://arxiv.org/abs/2612.49083v1",
-      "published": "2026-12-30T18:41:28+00:00",
-      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, b...",
+      "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+      "url": "http://arxiv.org/abs/2612.50002v1",
+      "published": "2026-12-31T07:47:39+00:00",
+      "summary": "An agent can guess the right answer before it has enough evidence or keep asking questions after the answer is clear. Final accuracy misses both errors. We present SCOPE, a training-free framework for deciding what to ask and when to stop. A large language model (LLM) translates the task rules into ...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-      "url": "http://arxiv.org/abs/2612.49047v1",
-      "published": "2026-12-30T18:29:12+00:00",
-      "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a...",
+      "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+      "url": "http://arxiv.org/abs/2612.49975v1",
+      "published": "2026-12-31T07:28:52+00:00",
+      "summary": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that reward hacking spreads...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "url": "http://arxiv.org/abs/2612.49042v1",
-      "published": "2026-12-30T18:24:34+00:00",
-      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming...",
+      "title": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
+      "url": "http://arxiv.org/abs/2612.49958v1",
+      "published": "2026-12-31T07:18:10+00:00",
+      "summary": "Traffic agents for closed-loop evaluation are trained by imitating logged driving, and reinforcement learning post-training is meant to repair the interactions imitation gets wrong: the merges and unprotected turns where a driver could yield or push ahead, but the log shows only what one driver did....",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
-      "url": "http://arxiv.org/abs/2612.48987v1",
-      "published": "2026-12-30T17:56:30+00:00",
-      "summary": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task genera...",
+      "title": "InterReason: Sharing and Shaping Situated Reasoning with AR Agents",
+      "url": "http://arxiv.org/abs/2612.49956v1",
+      "published": "2026-12-31T07:15:57+00:00",
+      "summary": "Wearable AI agents increasingly support reasoning-intensive physical tasks, in which task reasoning is tightly coupled with inspecting and interpreting an evolving environment. Yet interaction with these agents remains largely centered on their outputs or communicated cues, offering limited opportun...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
-      "url": "http://arxiv.org/abs/2612.48956v1",
-      "published": "2026-12-30T17:42:54+00:00",
-      "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic craf...",
+      "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+      "url": "http://arxiv.org/abs/2612.49951v1",
+      "published": "2026-12-31T07:12:05+00:00",
+      "summary": "Agents and embodied systems increasingly rely on large language models to produce structured generation for information extraction, tool invocation, and action commands. Recurring workloads are widely applied in practical scenarios, where requests from the same task share predefined field names, fie...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
-      "url": "http://arxiv.org/abs/2612.48948v1",
-      "published": "2026-12-30T17:37:30+00:00",
-      "summary": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (...",
+      "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+      "url": "http://arxiv.org/abs/2612.49931v1",
+      "published": "2026-12-31T07:00:05+00:00",
+      "summary": "Language model agents encounter incidental credentials in files, tickets, and logs during ordinary task execution. The same credential may require verbatim delivery in one context and withholding in another, even when the tool and destination remain fixed. We introduce StrayKeys, a counterfactual be...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-      "url": "http://arxiv.org/abs/2612.48936v1",
-      "published": "2026-12-30T17:33:06+00:00",
-      "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce P...",
+      "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+      "url": "http://arxiv.org/abs/2612.49909v1",
+      "published": "2026-12-31T06:41:45+00:00",
+      "summary": "Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances. However, exi...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "AI Agents Replacing Human Players: Application in Game Balancing",
-      "url": "http://arxiv.org/abs/2612.48927v1",
-      "published": "2026-12-30T17:30:49+00:00",
-      "summary": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games wit...",
+      "title": "TETHER: Robust Watermarking for Diffusion Models via Latent Synchronization and Content Binding",
+      "url": "http://arxiv.org/abs/2612.49905v1",
+      "published": "2026-12-31T06:40:11+00:00",
+      "summary": "In-generation watermarking has emerged as a promising approach to verifying the provenance of images generated by Latent Diffusion Models (LDMs). However, existing schemes remain vulnerable to removal and forgery attacks, which can cause verifiers to reject legitimately watermarked images and accept...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
-      "url": "http://arxiv.org/abs/2612.48925v1",
-      "published": "2026-12-30T17:30:08+00:00",
-      "summary": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in ...",
+      "title": "Compute-Enhanced AI Worms: Modeling, Bistability, and Active Cyber Defense",
+      "url": "http://arxiv.org/abs/2612.49886v1",
+      "published": "2026-12-31T06:26:24+00:00",
+      "summary": "Large Language Model (LLM)-powered agents can reason, invoke tools, execute code, and adapt to heterogeneous environments. When weaponized as AI worms, they can also exploit the compute resources of compromised hosts, creating a positive feedback loop in which growing computational capability accele...",
       "cves": [],
       "related_links": []
     },
     {
       "category": "Cloud & AI Security",
       "source": "arXiv (cs.CR / cs.AI)",
-      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-      "url": "http://arxiv.org/abs/2612.48915v1",
-      "published": "2026-12-30T17:25:50+00:00",
-      "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We i...",
+      "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+      "url": "http://arxiv.org/abs/2612.49864v1",
+      "published": "2026-12-31T06:08:25+00:00",
+      "summary": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene nam...",
       "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "What Must an Agent Remember to Undo Its Work?",
-      "url": "http://arxiv.org/abs/2612.48887v1",
-      "published": "2026-12-30T17:10:46+00:00",
-      "summary": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit, i...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit",
-      "url": "http://arxiv.org/abs/2612.48833v1",
-      "published": "2026-12-30T16:45:56+00:00",
-      "summary": "When no roadside unit is in reach, connected vehicles that detect misbehavior have to warn each other directly over V2V, and each receiver must decide whether to relay the warning. An in-vehicle design can give detection and forwarding to one integrated agent or to two separate agents, and the choic...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
-      "url": "http://arxiv.org/abs/2612.48797v1",
-      "published": "2026-12-30T16:34:07+00:00",
-      "summary": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retai...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "EPA: Extensible Post-Quantum Authorization",
-      "url": "http://arxiv.org/abs/2612.48789v1",
-      "published": "2026-12-30T16:28:59+00:00",
-      "summary": "Multi-agent workflows require agents to transfer restricted authority while preserving verifiable authorization across successive handoffs. In post-quantum settings, signatures and public keys can substantially increase the evidence accumulated by extensible authorization tokens. This paper presents...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Scaling Laws for Evaluation Ambiguity in AI Control",
-      "url": "http://arxiv.org/abs/2612.48776v1",
-      "published": "2026-12-30T16:23:25+00:00",
-      "summary": "AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit. With a limited audit budget and potentially many harmful actions, the supervisor...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "SACT: Selective Authorization for Cooperative agenTs",
-      "url": "http://arxiv.org/abs/2612.48687v1",
-      "published": "2026-12-30T15:46:18+00:00",
-      "summary": "Multi-step agentic workflows may require authorization to evolve as participants restrict permissions and incorporate information produced at runtime. Such evolution should remain verifiable without repeated issuer interaction, while supporting selective disclosure of authorization information. This...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation",
-      "url": "http://arxiv.org/abs/2612.48670v1",
-      "published": "2026-12-30T15:34:52+00:00",
-      "summary": "Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
-      "url": "http://arxiv.org/abs/2612.48596v1",
-      "published": "2026-12-30T15:02:41+00:00",
-      "summary": "Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should s...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Cloud & AI Security",
-      "source": "arXiv (cs.CR / cs.AI)",
-      "title": "A Knowledge-Based Framework for Topology-Aware Security Assurance in Mobile Networks",
-      "url": "http://arxiv.org/abs/2612.48555v1",
-      "published": "2026-12-30T14:42:25+00:00",
-      "summary": "Modern mobile networks span multiple generations, network domains, and signaling protocols, making asset discovery and security assurance increasingly challenging. This paper presents a knowledge-based framework integrating telecom asset discovery, security control assessment, topology-aware risk an...",
-      "cves": [],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrar...",
-      "cves": [
-        "CVE-2026-107105"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
-      "cves": [
-        "CVE-2026-149566"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vu...",
-      "cves": [
-        "CVE-2026-13403"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can ...",
-      "cves": [
-        "CVE-2026-107101"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
-      "cves": [
-        "CVE-2026-94182"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-160616: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
-      "cves": [
-        "CVE-2026-160616"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-160618: PaperCut MF External Control of File Name or Path Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
-      "cves": [
-        "CVE-2026-160618"
-      ],
-      "related_links": []
-    },
-    {
-      "category": "Vulnerability Mgmt",
-      "source": "CISA KEV",
-      "title": "CVE-2026-160619: PaperCut MF Deserialization of Untrusted Data Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
-      "cves": [
-        "CVE-2026-160619"
-      ],
       "related_links": []
     }
   ]
